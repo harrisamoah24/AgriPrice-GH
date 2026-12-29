@@ -39,17 +39,29 @@ The project uses the World Bank Real Time Food Prices dataset for Ghana.
 The dataset contains both original price records and modeled price estimates.
 ## Data Source
 
-This project uses the World Bank's Real Time Food Prices dataset for Ghana, covering 44 markets from 2007 to 2026.
+## Data Source
 
-Dataset version: December 14, 2026.
+This project uses the World Bank's Real Time Food Prices (RTFP) dataset for Ghana, covering 44 markets from 2007 to 2026.
 
-Author: Bo Pieter Johannes Andrée.
+**Dataset version:** December 14, 2026.
 
-Source: https://microdata.worldbank.org/catalog/8646
+**Official citation:**
 
-DOI: https://doi.org/10.48529/2ZH0-JF55
+Andrée, B. P. J. (2021). Monthly food price estimates by product and market (Version 2026-12-14). GHA_2021_RTFP_v02_M. Washington, DC: World Bank Microdata Library. https://doi.org/10.48529/2ZH0-JF55
 
-The dataset includes modeled price estimates. This independent portfolio project is not affiliated with or endorsed by the World Bank.
+**Source:** https://microdata.worldbank.org/catalog/8646
+
+### Data Usage and Licensing
+
+The dataset of price estimates is published as open data. Its use and redistribution are subject to the World Bank's applicable dataset terms and conditions.
+
+The data has been cleaned, transformed and analyzed independently for this portfolio project.
+
+### Disclaimer
+
+The dataset includes modeled price estimates and is provided without guarantees of accuracy or completeness. The findings are intended for analytical and educational purposes.
+
+This independent portfolio project is not affiliated with or endorsed by the World Bank.
 ## Tools and Technologies
 
 - **Python:** Data cleaning, transformation and exploratory data analysis.
