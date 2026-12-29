@@ -19,3 +19,12 @@ desktop.ini
 # Credentials and sensitive configuration
 .env
 .env.*
+# Local datasets
+/01_Raw_Data/
+/02_Cleaned_Data/
+
+# Local Power BI files
+*.pbix
+
+# Local dashboard reports
+/05_Dashboard/reports/
