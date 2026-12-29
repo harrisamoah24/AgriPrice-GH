@@ -57,6 +57,10 @@ The dataset of price estimates is published as open data. Its use and redistribu
 
 The data has been cleaned, transformed and analyzed independently for this portfolio project.
 
+The source dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), subject to the [World Bank's additional Terms of Use for Datasets](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets) and any applicable dataset-specific restrictions.
+
+These attribution and usage requirements also apply to redistribution of the source data and its adaptations.
+
 ### Disclaimer
 
 The dataset includes modeled price estimates and is provided without guarantees of accuracy or completeness. The findings are intended for analytical and educational purposes.
